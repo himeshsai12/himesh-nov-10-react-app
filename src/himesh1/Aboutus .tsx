@@ -6,7 +6,7 @@ export default function Aboutus () {
     <div>
         
       <Header />
-      About Us
+      About me
           </div>
   )
 }
